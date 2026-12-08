@@ -1,15 +1,15 @@
 # GOES fog POC — running report
 
-Updated 2026-12-07T04:19+00:00. Daytime (9 am–5 pm Pacific) scans only.
+Updated 2026-12-08T04:28+00:00. Daytime (9 am–5 pm Pacific) scans only.
 
 | metric | value |
 |---|---|
-| days | 12 |
-| cell_times | 3552 |
-| agreement | 0.5920608108108109 |
-| station_disagreements | 61 |
-| goes_right_share | 0.3770491803278688 |
-| om_right_share | 0.6229508196721312 |
+| days | 11 |
+| cell_times | 3360 |
+| agreement | 0.5991071428571428 |
+| station_disagreements | 53 |
+| goes_right_share | 0.32075471698113206 |
+| om_right_share | 0.6792452830188679 |
 | median_latency_min | 1.9166666666666667 |
 | median_delivery_min | 97.8 |
 | fog_mornings | 0 |

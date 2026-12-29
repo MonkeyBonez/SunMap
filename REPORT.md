@@ -1,6 +1,6 @@
 # GOES fog POC — running report
 
-Updated 2026-12-29T00:14+00:00. Daytime (9 am–5 pm Pacific) scans only.
+Updated 2026-12-29T07:22+00:00. Daytime (9 am–5 pm Pacific) scans only.
 
 | metric | value |
 |---|---|
